@@ -5,6 +5,7 @@
   "description": "Editable LUTWIYO proposal template pack built with PptxGenJS",
   "scripts": {
     "build": "node src/build_lutwiyo_template_pack.js",
+    "build:ai-testcases": "node src/build_ai_prompt_test_cases.js",
     "check:resolution": "python3 tools/check_template_spec.py",
     "check:font-range": "python3 tools/check_font_range.py",
     "check:palette": "python3 tools/check_palette.py"
