@@ -1,0 +1,20 @@
+{
+  "name": "lutwiyo-template-pack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable LUTWIYO proposal template pack built with PptxGenJS",
+  "scripts": {
+    "build": "node src/build_lutwiyo_template_pack.js",
+    "check:resolution": "python3 tools/check_template_spec.py",
+    "check:font-range": "python3 tools/check_font_range.py",
+    "check:palette": "python3 tools/check_palette.py"
+  },
+  "dependencies": {
+    "fontkit": "^2.0.4",
+    "linebreak": "^1.1.0",
+    "mathjax-full": "^3.2.2",
+    "pptxgenjs": "^4.0.1",
+    "prismjs": "^1.30.0",
+    "skia-canvas": "^2.0.2"
+  }
+}
